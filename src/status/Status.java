@@ -4,9 +4,7 @@
  * and open the template in the editor.
  */
 package status;
-
 import java.util.Scanner;
-
 /** This class takes String input from user 
  * and calls method statusDetail to print the 
  * status of User-Rejected,Pending,Processing and Approved.
@@ -17,7 +15,6 @@ import java.util.Scanner;
  * @author srinivsi 
  */
 public class Status {
-
     /**
      * @param args the command line arguments
      */
@@ -29,5 +26,5 @@ public class Status {
     StausUser t= new StausUser();
     t.statusDetail(code); 
     }
-    
+
 }

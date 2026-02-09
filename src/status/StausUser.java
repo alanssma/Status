@@ -4,7 +4,6 @@
  * and open the template in the editor.
  */
 package status;
-
 /**
  * MidTerm-Exam
  * @author srinivsi
@@ -30,5 +29,5 @@ switch(code.toUpperCase())
         break;
         }
 }
- 
+
 }
